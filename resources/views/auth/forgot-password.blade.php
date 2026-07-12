@@ -1,0 +1,2 @@
+@extends('layouts.guest')
+@section('content')<div class="auth-card mx-auto"><h3 class="text-center">Recuperar contraseña</h3><p class="small text-muted">Te enviaremos un enlace de recuperación al correo registrado.</p><form method="POST" action="{{route('password.email')}}">@csrf <label class="form-label">Correo electrónico</label><input class="form-control mb-3" type="email" name="email" required><button class="btn btn-success w-100">Enviar enlace</button></form><p class="text-center small mt-3"><a href="{{route('login')}}">Volver</a></p></div>@endsection
